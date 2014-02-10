@@ -12,7 +12,10 @@ Possible resources:
 * Bash functions: http://tldp.org/LDP/abs/html/functions.html
 * [BPA: Bash Plugin Architecture](https://code.google.com/p/b-p-a/source/browse/trunk/BPA.sh)
 * [Github: Bash It](https://github.com/revans/bash-it)
-
+** (Library) preexec.bash hooks
+** (Library) [composure.sh](https://github.com/erichs/composure) for function metadata:
+* Unit Testing: https://github.com/apenwarr/wvtest
+ 
 ### Bash: Nested Functions
 
 Woaah.... =O
