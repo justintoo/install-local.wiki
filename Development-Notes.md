@@ -11,8 +11,9 @@ I can't be the only one that needs this!!!!!!! Or, maybe... I'm still in the cyb
 Possible resources:
 * Bash functions: http://tldp.org/LDP/abs/html/functions.html
 * [BPA: Bash Plugin Architecture](https://code.google.com/p/b-p-a/source/browse/trunk/BPA.sh)
+* [Github: Bash It](https://github.com/revans/bash-it)
 
-### Nested Bash Functions
+### Bash: Nested Functions
 
 Woaah.... =O
 
@@ -38,6 +39,22 @@ f2  #  Now, it's all right to call "f2",
     #+ since its definition has been made visible by calling "f1".
 
     # Thanks, S.C.
+```
+
+[See http://tldp.org/LDP/abs/html/functions.html]
+
+### Bash: Conditional Functions
+
+```bash
+if [ "$USER" = bozo ]
+then
+  bozo_greet ()   # Function definition embedded in an if/then construct.
+  {
+    echo "Hello, Bozo."
+  }
+fi  
+
+bozo_greet        # Works only for Bozo, and other users get an error.
 ```
 
 [See http://tldp.org/LDP/abs/html/functions.html]
