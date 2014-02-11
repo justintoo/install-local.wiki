@@ -1,3 +1,7 @@
+# February 11, 2014
+
+* (OpenSSL's) Nix package manager: https://github.com/NixOS/nix
+
 # February 10, 2014
 
 ## Hello, World!
