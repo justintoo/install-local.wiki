@@ -1,3 +1,11 @@
+# February 27, 2014
+
+See https://github.com/macmichael01/terminal-config.git
+
+* terminal-colors
+* composure
+* preexec
+
 # February 11, 2014
 
 * (OpenSSL's) Nix package manager: https://github.com/NixOS/nix
