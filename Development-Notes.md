@@ -1,3 +1,10 @@
+# December 19, 2014
+
+Need Bash testing framework / utilities:
+
+* https://github.com/lehmannro/assert.sh
+* https://github.com/sstephenson/bats
+
 # February 27, 2014
 
 See https://github.com/macmichael01/terminal-config.git
