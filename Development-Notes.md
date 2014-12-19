@@ -5,6 +5,12 @@ Need Bash testing framework / utilities:
 * https://github.com/lehmannro/assert.sh
 * https://github.com/sstephenson/bats
 
+See examples in the wild:
+
+* https://github.com/OiNutter/nodenv/tree/master/test
+* https://github.com/sstephenson/rbenv/tree/master/test
+* etc. [see bats wiki]
+
 # February 27, 2014
 
 See https://github.com/macmichael01/terminal-config.git
