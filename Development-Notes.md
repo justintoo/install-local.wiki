@@ -1,3 +1,27 @@
+# October 22, 2016
+
+[Double colons in Bourne Shell function names](http://owigger-snippets.blogspot.com/2012/05/double-colons-in-bourne-shell-function.html)
+
+For `sh` (bourne shell):
+
+```bash
+function foo__bar() {
+  ...
+}
+
+alias foo::bar=foo__bar
+```
+
+For `bash`:
+
+```bash
+function foo::bar() {
+  ...
+}
+```
+
+See example usage in https://github.com/jneen/balls.
+
 # December 19, 2014
 
 Need Bash testing framework / utilities:
